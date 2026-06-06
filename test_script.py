@@ -13,7 +13,7 @@ data = {
 }
 df = pd.DataFrame(data)
 
-print("--- ORİJİNAL VERİ ---")
+print("--- ORIGINAL DATA ---")
 print(df)
 print("\n")
 
