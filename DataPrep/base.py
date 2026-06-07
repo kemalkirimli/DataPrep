@@ -34,10 +34,10 @@ class BaseProcessor(ABC):
 
     # Template Method: The skeleton of the process is defined here.
     def process(self, df: pd.DataFrame) -> pd.DataFrame:
-        self.notify_observers(f"{self.__class__.__name__} process completed.")
+        self.notify_observers(f"{self.__class__.__name__} process starting.")
         df_copy = df.copy()
         
-        # Specific logic to be implemented by subclasses (Hook)
+        # Specific logic to be implemented by subclasses 
         result_df = self._apply(df_copy)
         
         self.notify_observers(f"{self.__class__.__name__} process completed.")
